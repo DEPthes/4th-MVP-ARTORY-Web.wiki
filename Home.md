@@ -2,6 +2,8 @@
 
 ## ⭐️ 브랜치(Branch) 컨벤션
 
+**이슈를 만들고 create branch 버튼을 눌러서 브랜치 생성한다.**
+
 1. **main** : 최종 배포를 위한 branch. Pull Request를 이용해 develope branch를 최종 merge
 2. **develop** : 배포하기 전 개발 중일 때 각자의 브랜치에서 merge하는 브랜치
 3. **feat / #이슈 번호 / 기능명** : feature 브랜치. 새로운 기능 개발. 개발이 완료되면 develop 브랜치로 병합
@@ -23,7 +25,6 @@
       $ git checkout feat/#이슈번호/기능명
 
 ---
-
 
 ## ⭐️ 이슈(Issue) 컨벤션
 
